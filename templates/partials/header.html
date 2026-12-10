@@ -1,0 +1,18 @@
+{# The site header and navigation. This is included on every page by base.html. #}
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    {# TODO: replace the text brand with your custom CITPics logo in static/img/ #}
+    <a class="navbar-brand" href="{{ url_for('home') }}">CITPics</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('home') }}">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="{{ url_for('login') }}">Log in</a></li>
+        {# TODO: add links for Register, Photos, Upload and Admin once their routes exist #}
+      </ul>
+    </div>
+  </div>
+</nav>

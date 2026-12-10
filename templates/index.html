@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Home | CITPics{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+  <h1>Welcome to CITPics</h1>
+  {# TODO (Step 2): change this line to your name, then commit and push. #}
+  <p class="lead">Built by: Your Name Here</p>
+  <p>Share your photos, like them, and comment on photos from other users.</p>
+  <a class="btn btn-primary" href="{{ url_for('login') }}">Log in</a>
+</div>
+{% endblock %}
