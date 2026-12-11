@@ -1,0 +1,9 @@
+{
+  "commands": {
+    "Install Flask": "cd ~/workspace && pip3 install --user -r requirements.txt",
+    "Run Flask": "cd ~/workspace && python3 -m flask --app app run --debug --host=0.0.0.0 --port=3000"
+  },
+  "preview": {
+    "CITPics (Box URL)": "https://{{domain3000}}/"
+  }
+}

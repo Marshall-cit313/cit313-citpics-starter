@@ -6,35 +6,24 @@
 
 ## How to run
 
-### Option 1: Docker (recommended)
+### In Codio (class default)
 
-```
-docker compose up
-```
+1. Menu **Run > Install Flask** (first time only).
+2. Menu **Run > Run Flask**. Leave that terminal open.
+3. Menu **Preview > CITPics (Box URL)** to open the site.
 
-Open http://127.0.0.1:5000. Press Ctrl+C to stop. Edits to your files show up when you refresh the browser.
+Edits show up when you refresh the preview. Press Ctrl+C in the terminal to stop the server.
 
-### Option 2: Python on your computer
-
-Windows (PowerShell):
+### On your own computer (optional)
 
 ```
 python -m venv venv
-venv\Scripts\Activate.ps1
+venv\Scripts\Activate.ps1        # Mac/Linux: source venv/bin/activate
 pip install -r requirements.txt
-flask --app app run --debug
+flask --app app run --debug --port 3000
 ```
 
-Mac/Linux:
-
-```
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-flask --app app run --debug
-```
-
-Open http://127.0.0.1:5000.
+Open http://127.0.0.1:3000. Or with Docker: `docker compose up` and open http://127.0.0.1:5000.
 
 ## Pages
 
