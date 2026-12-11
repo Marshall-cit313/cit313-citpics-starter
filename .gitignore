@@ -10,3 +10,6 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Codio guide files (instructor content, not part of your site)
+.guides/
