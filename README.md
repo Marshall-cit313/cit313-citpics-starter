@@ -6,25 +6,12 @@
 
 ## How to run
 
-### In GitHub Codespaces (class default)
+Work in VS Code on your own computer. If you haven't yet, do the one-time **Week 1 Computer Setup** in Blackboard (VS Code, Python, Git). Then in VS Code use **File > Open Folder** and open this repo's folder (the one you cloned from GitHub).
 
-Open your repo on GitHub, then **Code > Codespaces > Create codespace on main**. It opens VS Code in your browser with everything installed. Flask is installed for you the first time.
-
-1. Menu **Terminal > Run Task... > Run Flask** (or type `python3 -m flask --app app run --debug --port 3000`). Leave that terminal open.
-2. The site opens in a new tab. If it doesn't, open the **Ports** tab and click the globe icon next to port 3000.
-
-Edits show up when you refresh the preview. Press Ctrl+C in the terminal to stop the server.
-
-### On your own computer (optional)
-
-```
-python -m venv venv
-venv\Scripts\Activate.ps1        # Mac/Linux: source venv/bin/activate
-pip install -r requirements.txt
-flask --app app run --debug --port 3000
-```
-
-Open http://127.0.0.1:3000. Or with Docker: `docker compose up` and open http://127.0.0.1:5000.
+1. The first time only: **Terminal > Run Task... > Install Flask** (or `py -m pip install -r requirements.txt` on Windows, `python3 -m pip install -r requirements.txt` on a Mac).
+2. Menu **Terminal > Run Task... > Run Flask** (or `py -m flask --app app run --debug --port 3000` on Windows, `python3 -m flask --app app run --debug --port 3000` on a Mac). Leave that terminal open.
+3. Open http://localhost:3000 in your browser. Refresh it to see your edits. Press Ctrl+C in the terminal to stop the server.
+4. With Docker Desktop instead (optional): `docker compose up` and open http://localhost:5000.
 
 ## Pages
 
@@ -37,3 +24,7 @@ Open http://127.0.0.1:3000. Or with Docker: `docker compose up` and open http://
 ## Screenshot
 
 (Add a screenshot of your home page here.)
+
+## Submitting
+
+In the Source Control panel, write a commit message, **Commit**, then **Sync Changes** (or `git add .`, `git commit -m "message"`, `git push`). Your last push before the deadline is what gets graded.
