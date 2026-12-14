@@ -6,11 +6,12 @@
 
 ## How to run
 
-### In Codio (class default)
+### In GitHub Codespaces (class default)
 
-1. Menu **Run > Install Flask** (first time only).
-2. Menu **Run > Run Flask**. Leave that terminal open.
-3. Menu **Preview > CITPics (Box URL)** to open the site.
+Open your repo on GitHub, then **Code > Codespaces > Create codespace on main**. It opens VS Code in your browser with everything installed. Flask is installed for you the first time.
+
+1. Menu **Terminal > Run Task... > Run Flask** (or type `python3 -m flask --app app run --debug --port 3000`). Leave that terminal open.
+2. The site opens in a new tab. If it doesn't, open the **Ports** tab and click the globe icon next to port 3000.
 
 Edits show up when you refresh the preview. Press Ctrl+C in the terminal to stop the server.
 

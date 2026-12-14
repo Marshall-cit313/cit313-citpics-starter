@@ -7,9 +7,8 @@ __pycache__/
 *.pyc
 
 # Editor and OS files
-.vscode/
+.vscode/*
+!.vscode/tasks.json
 .DS_Store
 Thumbs.db
 
-# Codio guide files (instructor content, not part of your site)
-.guides/
